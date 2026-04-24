@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#0F6CBD</color>
+    <color name="primary_dark">#0B4F8A</color>
+    <color name="primary_light">#D9ECFD</color>
+    <color name="accent">#1AAE9F</color>
+    <color name="background">#F4F7FB</color>
+    <color name="surface_card">#FFFFFFFF</color>
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="chat_mine">#0F6CBD</color>
+    <color name="chat_other">#E8EEF5</color>
+    <color name="success">#2E7D32</color>
+    <color name="warning">#ED6C02</color>
+    <color name="error">#D32F2F</color>
+    <color name="divider">#E5E7EB</color>
+    <color name="online">#22C55E</color>
+</resources>

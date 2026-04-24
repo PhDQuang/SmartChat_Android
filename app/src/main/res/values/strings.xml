@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">SmartChat</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Mật khẩu</string>
+    <string name="hint_name">Họ và tên</string>
+    <string name="hint_status">Trạng thái</string>
+    <string name="login">Đăng nhập</string>
+    <string name="register">Đăng ký</string>
+    <string name="logout">Đăng xuất</string>
+    <string name="send">Gửi</string>
+    <string name="create_group">Tạo nhóm</string>
+    <string name="smart_reply">AI trả lời nhanh</string>
+    <string name="summary">Tóm tắt</string>
+    <string name="translate">Dịch</string>
+    <string name="assistant">AI Assistant</string>
+    <string name="profile">Hồ sơ</string>
+    <string name="users">Người dùng</string>
+    <string name="chats">Trò chuyện</string>
+    <string name="groups">Nhóm</string>
+    <string name="chatbot_welcome">Xin chào, mình là trợ lý SmartChat. Hỏi gì cũng được.</string>
+    <string name="image_message">[Ảnh]</string>
+    <string name="empty_data">Chưa có dữ liệu</string>
+</resources>

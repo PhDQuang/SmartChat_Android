@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "173523267120",
+    "project_id": "smartchat-d0524",
+    "storage_bucket": "smartchat-d0524.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:173523267120:android:aebac767a10ea0b82bc7f5",
+        "android_client_info": {
+          "package_name": "hcmute.edu.vn.smartchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCufcoFenBNAillsPzwG70B1BPqVyzy2zE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
