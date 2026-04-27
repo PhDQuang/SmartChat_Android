@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_summarize"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="Tóm tắt"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_translate"
+        android:icon="@android:drawable/ic_menu_set_as"
+        android:title="Dịch"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_group_settings"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Cài đặt"
+        app:showAsAction="always" />
+</menu>

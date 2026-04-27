@@ -1,0 +1,14 @@
+# Build
+build/
+app/build/
+
+# Gradle
+.gradle/
+
+# Local config
+local.properties
+
+# Secret
+*.json
+!google-services.json
+

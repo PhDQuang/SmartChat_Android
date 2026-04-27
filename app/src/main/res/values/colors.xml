@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern color palette for SmartChat -->
+    <color name="primary">#6C63FF</color>
+    <color name="primary_dark">#5048E5</color>
+    <color name="accent">#FF6584</color>
+    
+    <color name="background_light">#F7F7F9</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="text_primary_light">#2D3142</color>
+    <color name="text_secondary_light">#9C9EB9</color>
+    
+    <color name="background_dark">#1E1E2C</color>
+    <color name="surface_dark">#2B2B40</color>
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B0B3C6</color>
+    
+    <color name="msg_sent">#6C63FF</color>
+    <color name="msg_received_light">#EAEAEA</color>
+    <color name="msg_received_dark">#3F3F5A</color>
+
+    <!-- Semantic aliases -->
+    <color name="background">@color/background_light</color>
+    <color name="surface">@color/surface_light</color>
+    <color name="text_primary">@color/text_primary_light</color>
+    <color name="text_secondary">@color/text_secondary_light</color>
+    <color name="msg_received">@color/msg_received_light</color>
+</resources>
